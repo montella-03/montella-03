@@ -4,7 +4,7 @@
 
 <p align="left"> <a href="https://twitter.com/montella_c" target="blank"><img src="https://img.shields.io/twitter/follow/montella_c?logo=twitter&style=for-the-badge" alt="montella_c" /></a> </p>
 
-- 🌱 I’m currently learning **IOT**
+- 🌱 I’m currently learning **Cool stuffs**
 
 - 💬 Ask me about **Java,SpringBoot, Vaadin ,Hilla,Argo etc**
 
